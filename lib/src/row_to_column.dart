@@ -25,18 +25,18 @@ class RowToColumn extends StatelessWidget {
     return ((isColumnToRow ?? false) ? isVertical : !isVertical)
         ? Row(
             mainAxisAlignment:
-                mainAxisAlignment ?? const Row().mainAxisAlignment,
-            mainAxisSize: mainAxisSize ?? const Row().mainAxisSize,
+                mainAxisAlignment ?? MainAxisAlignment.start,
+            mainAxisSize: mainAxisSize ?? MainAxisSize.max,
             crossAxisAlignment:
-                crossAxisAlignment ?? const Row().crossAxisAlignment,
+                crossAxisAlignment ?? CrossAxisAlignment.center,
             children: children,
           )
         : Column(
             mainAxisAlignment:
-                mainAxisAlignment ?? const Column().mainAxisAlignment,
-            mainAxisSize: mainAxisSize ?? const Column().mainAxisSize,
+                mainAxisAlignment ?? MainAxisAlignment.start,
+            mainAxisSize: mainAxisSize ?? MainAxisSize.max,
             crossAxisAlignment:
-                crossAxisAlignment ?? const Column().crossAxisAlignment,
+                crossAxisAlignment ?? CrossAxisAlignment.center,
             children: children,
           );
   }
